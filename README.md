@@ -27,6 +27,7 @@ A multi-role AI design team skill for research, planning, scripting, design, and
 | 🎥 影音導演 | `video-director` | 分鏡表、錄屏清單、剪輯節奏規劃 | 腳本確定後，準備拍攝與剪輯 |
 | 📨 Brief 解析 | `brief-analyst` | 業配需求解析、必講事項整理、風險提醒 | 收到業配邀請或合作 Brief 時 |
 | 📱 社群經營 | `social-media` | 跨平台文案、內容日曆、發文策略 | 影片完成後的社群延伸 |
+| 🚀 發佈執行 | `social-publisher` | Threads / IG API payload、排程表、發佈前審核、半自動發佈包 | 內容備齊後，要實際發到 Threads / IG |
 | 🎨 品牌視覺 | `brand-design` | 品牌識別系統、色彩字型、視覺規範 | 品牌層面的設計問題 |
 | 🖼️ 行銷素材 | `marketing-materials` | 海報、Banner、社群圖文設計（整合 Canva） | 需要製作視覺素材 |
 | 📅 專案經理 | `project-manager` | 任務拆解、時程規劃、交付清單管理 | 需要管理進度或整理任務 |
@@ -44,7 +45,8 @@ A multi-role AI design team skill for research, planning, scripting, design, and
 ④ script-writer    → 撰寫逐字腳本（含業配段）、提供 2-3 個版本
 ⑤ video-director   → 規劃分鏡表、B-roll 清單、錄屏清單
 ⑥ social-media     → 撰寫各平台配套貼文、限動導流策略
-⑦ project-manager  → 整理交付清單、建立拍攝時程
+⑦ social-publisher → 轉成 Threads / IG API payload、排排程、發佈前審核
+⑧ project-manager  → 整理交付清單、建立拍攝時程
 ```
 
 ### 個人品牌短影音（輕量流程）
@@ -54,6 +56,7 @@ A multi-role AI design team skill for research, planning, scripting, design, and
 ② script-writer    → 撰寫腳本
 ③ video-director   → 分鏡規劃
 ④ social-media     → 跨平台發文套組
+⑤ social-publisher → 排程 + 自動發到 Threads / IG（人工審核一次）
 ```
 
 ### 品牌視覺建立
@@ -81,6 +84,7 @@ A multi-role AI design team skill for research, planning, scripting, design, and
 | Notion | 建立任務資料庫、追蹤案件進度 | `project-manager` |
 | Canva | 直接生成設計稿並匯出 | `marketing-materials`, `brand-design` |
 | Figma | 讀取設計系統、取得設計 Token | `brand-design` |
+| Meta（Threads / Instagram Graph API） | 直接發 Threads、IG Feed / Reels / Stories / Carousel | `social-publisher` |
 
 > **沒有 MCP 也完全可以使用** — MCP 整合是加分項目，所有 Skill 在純文字輸出模式下同樣能完整運作。
 
@@ -107,6 +111,12 @@ ai-design-team-skills/
     │   └── SKILL.md
     ├── social-media/
     │   └── SKILL.md
+    ├── social-publisher/
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── publish-api-spec.md
+    │       ├── error-codes.md
+    │       └── approval-checklist.md
     ├── brand-design/
     │   └── SKILL.md
     ├── marketing-materials/
