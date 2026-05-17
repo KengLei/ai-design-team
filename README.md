@@ -96,33 +96,40 @@ A multi-role AI design team skill for research, planning, scripting, design, and
 ai-design-team-skills/
 ├── README.md
 ├── SETUP.md
-└── skills/
-    ├── creative-director/
-    │   └── SKILL.md
-    ├── ai-researcher/
-    │   └── SKILL.md
-    ├── content-planner/
-    │   └── SKILL.md
-    ├── script-writer/
-    │   └── SKILL.md
-    ├── video-director/
-    │   └── SKILL.md
-    ├── brief-analyst/
-    │   └── SKILL.md
-    ├── social-media/
-    │   └── SKILL.md
-    ├── social-publisher/
-    │   ├── SKILL.md
-    │   └── references/
-    │       ├── publish-api-spec.md
-    │       ├── error-codes.md
-    │       └── approval-checklist.md
-    ├── brand-design/
-    │   └── SKILL.md
-    ├── marketing-materials/
-    │   └── SKILL.md
-    └── project-manager/
-        └── SKILL.md
+├── skills/
+│   ├── creative-director/
+│   │   └── SKILL.md
+│   ├── ai-researcher/
+│   │   └── SKILL.md
+│   ├── content-planner/
+│   │   └── SKILL.md
+│   ├── script-writer/
+│   │   └── SKILL.md
+│   ├── video-director/
+│   │   └── SKILL.md
+│   ├── brief-analyst/
+│   │   └── SKILL.md
+│   ├── social-media/
+│   │   └── SKILL.md
+│   ├── social-publisher/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       ├── publish-api-spec.md
+│   │       ├── error-codes.md
+│   │       └── approval-checklist.md
+│   ├── brand-design/
+│   │   └── SKILL.md
+│   ├── marketing-materials/
+│   │   └── SKILL.md
+│   └── project-manager/
+│       └── SKILL.md
+└── apps/
+    └── publisher/                # Threads / IG publish worker（Next.js + TS）
+        ├── README.md
+        ├── src/lib/              # Meta API clients + zod schemas
+        ├── src/cli/publish.ts    # CLI 執行 payload
+        ├── src/app/api/publish/  # HTTP 端點
+        └── examples/             # 範例 payload
 ```
 
 ---
@@ -136,6 +143,19 @@ ai-design-team-skills/
 2. 將 `skills/` 資料夾的內容上傳至你的 Claude.ai 自訂 Skill 設定
 3. 開啟新對話，Claude 就會自動根據任務觸發對應角色
 4. 若想指定角色，直接在對話中說明即可（例：「用 content-planner 幫我發想主題」）
+
+### 想要實際把貼文發到 Threads / Instagram？
+
+`social-publisher` Skill 只負責產出可發佈的 payload，要真的發出去需要一個 worker 服務。本 repo 附了一個最小可跑的 publish worker 在 [`apps/publisher/`](./apps/publisher/)：
+
+```bash
+cd apps/publisher
+npm install
+cp .env.example .env.local   # 填入 Threads / IG token
+DRY_RUN=true npm run publish:run -- examples/threads-image.json
+```
+
+完整說明見 [`apps/publisher/README.md`](./apps/publisher/README.md)。
 
 ---
 

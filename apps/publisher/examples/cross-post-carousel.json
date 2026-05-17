@@ -1,0 +1,39 @@
+{
+  "job_id": "example_cross_carousel_001",
+  "scheduled_at": "2026-05-19T20:00:00+08:00",
+  "approval": {
+    "required": true,
+    "approved_by": "winter",
+    "approved_at": "2026-05-19T19:45:00+08:00"
+  },
+  "targets": [
+    {
+      "platform": "threads",
+      "payload": {
+        "media_type": "CAROUSEL",
+        "text": "五月精選清單 5 件，存起來慢慢看",
+        "children": [
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/01.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/02.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/03.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/04.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/05.jpg" }
+        ]
+      }
+    },
+    {
+      "platform": "instagram",
+      "payload": {
+        "media_type": "CAROUSEL",
+        "caption": "五月精選清單 ✨\n左滑看 5 個小亮點\n\n#五月清單 #生活提案 #日常",
+        "children": [
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/01.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/02.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/03.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/04.jpg" },
+          { "media_type": "IMAGE", "image_url": "https://cdn.example.com/carousel/05.jpg" }
+        ]
+      }
+    }
+  ]
+}

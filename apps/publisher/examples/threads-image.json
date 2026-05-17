@@ -1,0 +1,19 @@
+{
+  "job_id": "example_threads_image_001",
+  "scheduled_at": "2026-05-17T19:00:00+08:00",
+  "approval": {
+    "required": true,
+    "approved_by": "winter",
+    "approved_at": "2026-05-17T18:50:00+08:00"
+  },
+  "targets": [
+    {
+      "platform": "threads",
+      "payload": {
+        "media_type": "IMAGE",
+        "image_url": "https://cdn.example.com/post001.jpg",
+        "text": "今日小提案：每天花 5 分鐘整理桌面，一週後生活效率會悄悄不一樣。"
+      }
+    }
+  ]
+}
