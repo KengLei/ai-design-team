@@ -35,6 +35,9 @@ Use for posters, banners, campaign assets, and integrated visual material planni
 ### social-media
 Use for post captions, platform strategy, publishing planning, and content extension after production.
 
+### social-publisher
+Use for converting finalized content into platform-ready publish payloads (Threads API, Instagram Graph API), generating publishing schedules, running pre-publish approval checks, and producing copy-paste packs for platforms without public publish APIs (Xiaohongshu, Douyin). Operates at the execution edge, after social-media has produced the per-platform content.
+
 ### project-manager
 Use for task breakdown, workflow organization, timeline planning, and delivery coordination.
 
@@ -47,4 +50,5 @@ Use for task breakdown, workflow organization, timeline planning, and delivery c
 - Use video-director when production, scene design, or editing flow is needed.
 - Use brand-design and marketing-materials for visual output and campaign asset development.
 - Use social-media after content production to adapt outputs for platform publishing.
+- Use social-publisher after social-media has produced per-platform content, to convert it into API publish payloads, build the schedule, and run pre-publish approval.
 - Use project-manager whenever task coordination, sequencing, or execution planning is needed.

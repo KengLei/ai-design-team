@@ -1,0 +1,20 @@
+{
+  "job_id": "example_ig_reels_001",
+  "scheduled_at": "2026-05-18T12:30:00+08:00",
+  "approval": {
+    "required": true,
+    "approved_by": "winter",
+    "approved_at": "2026-05-18T12:00:00+08:00"
+  },
+  "targets": [
+    {
+      "platform": "instagram",
+      "payload": {
+        "media_type": "REELS",
+        "video_url": "https://cdn.example.com/reel001.mp4",
+        "caption": "新品開箱｜45 秒看完全部亮點 ✨\n\n你最期待哪一個功能？留言告訴我 👇\n\n#開箱 #新品 #生活提案",
+        "share_to_feed": true
+      }
+    }
+  ]
+}
