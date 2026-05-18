@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>訂單管理｜OnePage Shop</title>
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <h1>📦 OnePage Shop 後台</h1>
+      <div class="admin-actions">
+        <button id="exportBtn" class="btn btn-secondary">📥 匯出 CSV</button>
+        <button id="logoutBtn" class="btn btn-ghost">登出</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="stats">
+      <div class="stat-card">
+        <p class="stat-label">總訂單數</p>
+        <p class="stat-value" id="statTotal">—</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-label">今日訂單</p>
+        <p class="stat-value" id="statToday">—</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-label">累計營業額</p>
+        <p class="stat-value" id="statRevenue">—</p>
+      </div>
+    </section>
+
+    <section class="filters">
+      <select id="filterStatus">
+        <option value="all">全部狀態</option>
+        <option value="pending">待處理</option>
+        <option value="shipped">已出貨</option>
+        <option value="completed">已完成</option>
+        <option value="cancelled">已取消</option>
+      </select>
+      <input type="text" id="filterKeyword" placeholder="搜尋訂單編號 / 姓名 / 電話" />
+      <button id="refreshBtn" class="btn btn-secondary">🔄 重新整理</button>
+    </section>
+
+    <section class="table-wrap">
+      <table class="orders-table">
+        <thead>
+          <tr>
+            <th>訂單編號</th>
+            <th>時間</th>
+            <th>姓名</th>
+            <th>電話</th>
+            <th>數量</th>
+            <th>金額</th>
+            <th>付款</th>
+            <th>配送</th>
+            <th>狀態</th>
+            <th>動作</th>
+          </tr>
+        </thead>
+        <tbody id="ordersBody">
+          <tr><td colspan="10" class="empty">載入中...</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- 訂單詳情 Modal -->
+  <div class="modal" id="detailModal">
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose">×</button>
+      <h2>訂單詳情</h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

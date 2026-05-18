@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>後台登入｜OnePage Shop</title>
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body class="admin-login-body">
+  <div class="login-card">
+    <h1>後台登入</h1>
+    <p class="login-sub">OnePage Shop 訂單管理系統</p>
+    <form id="loginForm">
+      <label>
+        <span>帳號</span>
+        <input type="text" name="username" id="username" placeholder="admin" required autocomplete="username" />
+      </label>
+      <label>
+        <span>密碼</span>
+        <input type="password" name="password" id="password" placeholder="••••••••" required autocomplete="current-password" />
+      </label>
+      <div class="login-error" id="loginError"></div>
+      <button type="submit" id="loginBtn">登入</button>
+    </form>
+    <p class="login-hint">預設帳密：admin / admin123（請至 server.js 修改）</p>
+  </div>
+  <script src="/js/admin-login.js"></script>
+</body>
+</html>
