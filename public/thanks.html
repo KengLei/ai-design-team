@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>訂單完成｜潔顏精萃膠原煥膚露</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .thanks {
+      max-width: 540px;
+      margin: 80px auto;
+      padding: 48px 32px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(29, 53, 87, 0.08);
+      text-align: center;
+    }
+    .thanks-icon { font-size: 72px; margin-bottom: 16px; }
+    .thanks h1 { color: var(--text); margin-bottom: 12px; }
+    .thanks-id {
+      background: #fff8f3;
+      padding: 12px;
+      border-radius: 8px;
+      margin: 20px 0;
+      font-family: monospace;
+      font-size: 16px;
+    }
+    .thanks-amount { color: var(--primary); font-size: 28px; font-weight: 700; }
+    .thanks-back {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <section class="thanks">
+    <div class="thanks-icon">✅</div>
+    <h1>訂單成立成功！</h1>
+    <p>感謝您的訂購，我們將盡快為您出貨。</p>
+    <div class="thanks-id">
+      訂單編號：<strong id="orderId">—</strong>
+    </div>
+    <p>應付金額</p>
+    <div class="thanks-amount">NT$ <span id="amount">—</span></div>
+    <p style="margin-top:16px;color:#5a6c7d;font-size:14px">
+      客服人員將於上班時間（週一至週五 10:00 - 18:00）聯繫您確認訂單。
+    </p>
+    <a href="/" class="thanks-back">回首頁</a>
+  </section>
+  <script>
+    const params = new URLSearchParams(location.search);
+    document.getElementById('orderId').textContent = params.get('id') || '—';
+    const amount = params.get('amount');
+    document.getElementById('amount').textContent = amount ? Number(amount).toLocaleString() : '—';
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "onepage-shop",
+  "version": "1.0.0",
+  "description": "Taiwan-style one-page e-commerce landing page with a minimal order admin",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
